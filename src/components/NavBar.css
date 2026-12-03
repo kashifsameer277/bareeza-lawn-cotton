@@ -1,0 +1,57 @@
+
+.announcement {
+  background: #29251f;
+  color: #ffffff;
+  text-align: center;
+  padding: 9px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 5%;
+  background: #fffdf8;
+  border-bottom: 1px solid #eee7dc;
+}
+
+.brand {
+  text-decoration: none;
+  color: #9b7745;
+  font-size: 27px;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+.brand span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a,
+.nav-icons a {
+  text-decoration: none;
+  color: #29251f;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #b18a50;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
