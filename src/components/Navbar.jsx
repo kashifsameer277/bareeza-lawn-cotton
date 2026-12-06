@@ -1,9 +1,18 @@
 
 import { Link } from "react-router-dom";
+import { useContext } from "react";
 import { FaShoppingBag, FaUser } from "react-icons/fa";
+import { CartContext } from "../context/CartContext";
 import "./Navbar.css";
 
 function Navbar() {
+  const { cartItems } = useContext(CartContext);
+
+  const cartCount = cartItems.reduce(
+    (total, item) => total + item.quantity,
+    0
+  );
+
   return (
     <header>
       <div className="announcement">
@@ -30,8 +39,9 @@ function Navbar() {
             <FaUser />
           </Link>
 
-          <Link to="/cart" aria-label="Shopping cart">
+          <Link to="/cart" className="cart-icon">
             <FaShoppingBag />
+            <span className="cart-count">{cartCount}</span>
           </Link>
         </div>
       </nav>

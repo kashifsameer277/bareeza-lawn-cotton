@@ -53,3 +53,48 @@
 .product-info button:hover {
   background: #9b7745;
 }
+
+.view-details-button {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #a18145;
+  color: white;
+  padding: 11px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.view-details-button:hover {
+  background: #29251f;
+  color: white;
+}
+.card-size-selection {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #f8f5ef;
+  border: 1px solid #e5dccb;
+  border-radius: 6px;
+}
+
+.card-size-selection p {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.card-size-selection button {
+  margin: 4px;
+  padding: 8px 14px;
+  border: 1px solid #a18145;
+  background-color: white;
+  color: #29251f;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.card-size-selection button.selected-size {
+  background-color: #a18145;
+  color: white;
+  border-color: #a18145;
+}

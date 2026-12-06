@@ -1,0 +1,95 @@
+
+.checkout-page {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.checkout-page > h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #29251f;
+}
+
+.checkout-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+}
+
+.checkout-form-section,
+.checkout-summary {
+  padding: 25px;
+  border: 1px solid #e5dccb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.checkout-form-section h2,
+.checkout-summary h2 {
+  margin-bottom: 20px;
+  color: #a18145;
+}
+
+.checkout-form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-form-section label {
+  margin: 12px 0 6px;
+  font-weight: 600;
+  color: #29251f;
+}
+
+.checkout-form-section input,
+.checkout-form-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.checkout-form-section input:focus,
+.checkout-form-section textarea:focus {
+  border-color: #a18145;
+}
+
+.checkout-form-section button {
+  margin-top: 22px;
+  padding: 13px;
+  background: #a18145;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.checkout-form-section button:hover {
+  background: #29251f;
+}
+
+.checkout-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-item p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.checkout-total {
+  margin-top: 20px;
+  text-align: right;
+  color: #a18145;
+}
+
+@media (max-width: 768px) {
+  .checkout-container {
+    grid-template-columns: 1fr;
+  }
+}
