@@ -1,0 +1,80 @@
+
+.admin-add-product {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f8f6f1;
+  border: 1px solid #e5dccb;
+  border-radius: 8px;
+}
+
+.admin-add-product h1 {
+  color: #29251f;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.admin-add-product form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-add-product label {
+  margin: 14px 0 7px;
+  font-weight: 600;
+  color: #29251f;
+}
+
+.admin-add-product input,
+.admin-add-product select,
+.admin-add-product textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+}
+
+.admin-add-product input:focus,
+.admin-add-product select:focus,
+.admin-add-product textarea:focus {
+  border-color: #a18145;
+}
+
+.admin-add-product textarea {
+  resize: vertical;
+}
+
+.admin-add-product button {
+  margin-top: 20px;
+  padding: 13px;
+  border: none;
+  border-radius: 5px;
+  background-color: #a18145;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-add-product button:hover {
+  background-color: #29251f;
+}
+
+.admin-add-product button[type="button"] {
+  background-color: #777;
+}
+
+.admin-add-product button[type="button"]:hover {
+  background-color: #555;
+}
+
+@media (max-width: 600px) {
+  .admin-add-product {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+}

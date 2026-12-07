@@ -1,9 +1,11 @@
 
 import { useContext } from "react";
+import { useNavigate } from "react-router-dom";
 import { CartContext } from "../context/CartContext";
 import "./Checkout.css";
 
 function Checkout() {
+  const navigate = useNavigate();
   const { cartItems } = useContext(CartContext);
 
   const grandTotal = cartItems.reduce(
@@ -12,10 +14,29 @@ function Checkout() {
   );
 
   const handleSubmit = (event) => {
-    event.preventDefault();
+  event.preventDefault();
 
-    alert("Checkout form is ready. Order processing will be connected next.");
+  const formData = new FormData(event.currentTarget);
+
+  const order = {
+    orderNumber: `BRZ-${Date.now()}`,
+
+    customer: {
+      fullName: formData.get("fullName"),
+      contactNumber: formData.get("contactNumber"),
+      whatsappNumber: formData.get("whatsappNumber"),
+      city: formData.get("city"),
+      address: formData.get("address"),
+    },
+
+    items: cartItems,
+    total: grandTotal,
   };
+
+  navigate("/order-confirmation", {
+    state: { order },
+  });
+};
 
   if (cartItems.length === 0) {
     return (
@@ -38,6 +59,7 @@ function Checkout() {
             <label>Full Name</label>
             <input
               type="text"
+              name="fullName"
               placeholder="Enter your full name"
               required
             />
@@ -45,6 +67,7 @@ function Checkout() {
             <label>Contact Number</label>
             <input
               type="tel"
+              name="contactNumber"
               placeholder="03XXXXXXXXX"
               required
             />
@@ -52,6 +75,7 @@ function Checkout() {
             <label>WhatsApp Number</label>
             <input
               type="tel"
+              name="whatsappNumber"
               placeholder="Enter WhatsApp number"
               required
             />
@@ -59,6 +83,7 @@ function Checkout() {
             <label>City</label>
             <input
               type="text"
+              name="city"
               placeholder="Enter your city"
               required
             />
@@ -67,6 +92,7 @@ function Checkout() {
             <textarea
               placeholder="House number, street, area and nearby landmark"
               rows="4"
+              name="address"
               required
             />
 

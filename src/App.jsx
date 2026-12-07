@@ -7,6 +7,10 @@ import Shop from "./pages/Shop";
 import ProductDetails from "./pages/ProductDetails";
 import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
+import OrderConfirmation from "./pages/OrderConfirmation";
+import AdminDashboard from "./pages/AdminDashboard";
+import AdminProducts from "./pages/AdminProducts";
+import AdminAddProduct from "./pages/AdminAddProduct";
 function App() {
   return (
     <>
@@ -18,6 +22,10 @@ function App() {
         <Route path="/product/:code" element={<ProductDetails />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/checkout" element={<Checkout />} />
+        <Route path="/order-confirmation" element={<OrderConfirmation />}/>
+        <Route path="/admin/dashboard" element={<AdminDashboard />}/>
+        <Route path="/admin/products" element={<AdminProducts />}/>
+        <Route path="/admin/add-product" element={<AdminAddProduct />}/>
       </Routes>
     </>
   );

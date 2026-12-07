@@ -1,10 +1,11 @@
 
-import { useState } from "react";
+import { useState, useContext } from "react";
+import { ProductContext } from "../context/ProductContext";
 import "./Shop.css";
 import ProductCard from "../components/ProductCard";
-import products from "../data/products";
 
 function Shop() {
+  const { products } = useContext(ProductContext);
   const [selectedCategory, setSelectedCategory] =
     useState("All Products");
 

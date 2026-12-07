@@ -2,7 +2,7 @@
 import { useParams, Link } from "react-router-dom";
 import { useState, useContext } from "react";
 import { CartContext } from "../context/CartContext";
-import products from "../data/products";
+import { ProductContext } from "../context/ProductContext";
 import "./ProductDetails.css";
 const sizeMeasurements = {
   Small: {
@@ -46,6 +46,7 @@ const sizeMeasurements = {
 };
 
 function ProductDetails() {
+  const { products } = useContext(ProductContext);
   const { code } = useParams();
 const [selectedSize, setSelectedSize] = useState("");
 const { addToCart } = useContext(CartContext);
