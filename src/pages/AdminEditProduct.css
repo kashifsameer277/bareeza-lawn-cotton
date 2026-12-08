@@ -1,0 +1,49 @@
+.admin-edit-product {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.admin-edit-product h1 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.admin-edit-product form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-edit-product label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.admin-edit-product input,
+.admin-edit-product select,
+.admin-edit-product textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.admin-edit-product button {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+  background: #333;
+  color: white;
+}
+
+.admin-edit-product button:hover {
+  background: #555;
+}

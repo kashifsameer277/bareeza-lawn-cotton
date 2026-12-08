@@ -11,6 +11,7 @@ import OrderConfirmation from "./pages/OrderConfirmation";
 import AdminDashboard from "./pages/AdminDashboard";
 import AdminProducts from "./pages/AdminProducts";
 import AdminAddProduct from "./pages/AdminAddProduct";
+import AdminEditProduct from "./pages/AdminEditProduct";
 function App() {
   return (
     <>
@@ -26,6 +27,7 @@ function App() {
         <Route path="/admin/dashboard" element={<AdminDashboard />}/>
         <Route path="/admin/products" element={<AdminProducts />}/>
         <Route path="/admin/add-product" element={<AdminAddProduct />}/>
+        <Route path="/admin/products/edit/:code" element={<AdminEditProduct />}/>
       </Routes>
     </>
   );

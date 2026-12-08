@@ -26,10 +26,25 @@ export function ProductProvider({ children }) {
       newProduct,
     ]);
   };
-
+const deleteProduct = (productCode) => {
+  setProducts((previousProducts) =>
+    previousProducts.filter(
+      (product) => product.code !== productCode
+    )
+  );
+};
+const updateProduct = (updatedProduct) => {
+  setProducts((previousProducts) =>
+    previousProducts.map((product) =>
+      product.code === updatedProduct.code
+        ? updatedProduct
+        : product
+    )
+  );
+};
   return (
     <ProductContext.Provider
-      value={{ products, addProduct }}
+      value={{ products, addProduct, deleteProduct, updateProduct }}
     >
       {children}
     </ProductContext.Provider>
