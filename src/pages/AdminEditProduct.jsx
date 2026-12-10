@@ -28,7 +28,32 @@ const handleChange = (event) => {
     [name]: value,
   });
 };
+const handleImageChange = (event) => {
+  const file = event.target.files[0];
 
+  if (!file) return;
+
+  if (!file.type.startsWith("image/")) {
+    alert("Please select a valid image.");
+    return;
+  }
+
+  if (file.size > 1024 * 1024) {
+    alert("Image size must be less than 1 MB.");
+    return;
+  }
+
+  const reader = new FileReader();
+
+  reader.onloadend = () => {
+    setFormData((previousData) => ({
+      ...previousData,
+      image: reader.result,
+    }));
+  };
+
+  reader.readAsDataURL(file);
+};
 const handleSubmit = (event) => {
   event.preventDefault();
 
@@ -102,14 +127,25 @@ const handleSubmit = (event) => {
           required
         />
 
-        <label>Product Image URL</label>
-        <input
-          type="url"
-          name="image"
-          value={formData.image}
-          onChange={handleChange}
-          required
-        />
+       <label>Upload Product Image</label>
+
+<input
+  type="file"
+  accept="image/*"
+  onChange={handleImageChange}
+/>
+
+{formData.image && (
+  <div className="image-preview">
+    <p>Image Preview:</p>
+
+    <img
+      src={formData.image}
+      alt="Product Preview"
+      width="200"
+    />
+  </div>
+)}
 
         <label>Product Description</label>
         <textarea

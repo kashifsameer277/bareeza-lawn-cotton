@@ -1,7 +1,18 @@
 
 import "./AdminDashboard.css";
+import { useContext } from "react";
+import { ProductContext } from "../context/ProductContext";
+import { useNavigate } from "react-router-dom";
 
 function AdminDashboard() {
+  const { products } = useContext(ProductContext);
+  const navigate = useNavigate();
+
+const handleLogout = () => {
+  localStorage.removeItem("bareeza-admin");
+  alert("You have logged out successfully!");
+  navigate("/admin/login");
+};
   return (
     <div className="admin-dashboard">
 
@@ -30,6 +41,7 @@ function AdminDashboard() {
           </div>
 
           <h3>Administrator</h3>
+          <button onClick={handleLogout}>Logout</button>
         </header>
 
         {/* Dashboard Cards */}

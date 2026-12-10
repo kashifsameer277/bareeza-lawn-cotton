@@ -12,6 +12,8 @@ import AdminDashboard from "./pages/AdminDashboard";
 import AdminProducts from "./pages/AdminProducts";
 import AdminAddProduct from "./pages/AdminAddProduct";
 import AdminEditProduct from "./pages/AdminEditProduct";
+import AdminLogin from "./pages/AdminLogin";
+import ProtectedRoute from "./components/ProtectedRoute";
 function App() {
   return (
     <>
@@ -24,10 +26,11 @@ function App() {
         <Route path="/cart" element={<Cart />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/order-confirmation" element={<OrderConfirmation />}/>
-        <Route path="/admin/dashboard" element={<AdminDashboard />}/>
-        <Route path="/admin/products" element={<AdminProducts />}/>
-        <Route path="/admin/add-product" element={<AdminAddProduct />}/>
-        <Route path="/admin/products/edit/:code" element={<AdminEditProduct />}/>
+        <Route path="/admin/dashboard" element={ <ProtectedRoute><AdminDashboard /></ProtectedRoute>}/>
+        <Route path="/admin/products" element={<ProtectedRoute><AdminProducts /></ProtectedRoute>}/>
+        <Route path="/admin/add-product" element={<ProtectedRoute> <AdminAddProduct /></ProtectedRoute>}/>
+        <Route path="/admin/products/edit/:code" element={<ProtectedRoute><AdminEditProduct /></ProtectedRoute>}/>
+        <Route path="/admin/login" element={<AdminLogin />} />
       </Routes>
     </>
   );

@@ -1,0 +1,89 @@
+.admin-login-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #f5f5f5;
+}
+
+.admin-login-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-login-form h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.admin-login-form p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.admin-login-form label {
+  font-weight: 600;
+}
+
+.admin-login-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.admin-login-form button {
+  padding: 12px;
+  margin-top: 15px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.admin-login-form button:hover {
+  background: #555;
+}
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  padding: 12px 45px 12px 12px;
+  box-sizing: border-box;
+}
+
+.admin-login-form .password-field .password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+  background: transparent;
+  color: #333;
+  border: none;
+  border-radius: 0;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.admin-login-form .password-field .password-toggle:hover {
+  background: transparent;
+}
