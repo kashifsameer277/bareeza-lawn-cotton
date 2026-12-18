@@ -23,6 +23,7 @@ function Checkout() {
   const order = {
     orderNumber: `BRZ-${Date.now()}`,
 status: "New",
+orderDate: new Date().toISOString(),
     customer: {
       fullName: formData.get("fullName"),
       contactNumber: formData.get("contactNumber"),
