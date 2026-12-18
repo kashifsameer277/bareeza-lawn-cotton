@@ -2,11 +2,13 @@
 import { useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import { CartContext } from "../context/CartContext";
+import { OrderContext } from "../context/OrderContext";
 import "./Checkout.css";
 
 function Checkout() {
   const navigate = useNavigate();
   const { cartItems } = useContext(CartContext);
+  const { addOrder } = useContext(OrderContext);
 
   const grandTotal = cartItems.reduce(
     (total, item) => total + item.price * item.quantity,
@@ -20,7 +22,7 @@ function Checkout() {
 
   const order = {
     orderNumber: `BRZ-${Date.now()}`,
-
+status: "New",
     customer: {
       fullName: formData.get("fullName"),
       contactNumber: formData.get("contactNumber"),
@@ -32,7 +34,7 @@ function Checkout() {
     items: cartItems,
     total: grandTotal,
   };
-
+addOrder(order);
   navigate("/order-confirmation", {
     state: { order },
   });

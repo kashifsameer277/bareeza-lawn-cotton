@@ -1,0 +1,241 @@
+
+.admin-orders-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f6f6f6;
+}
+
+/* Page Header */
+.admin-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.admin-orders-header h1 {
+  font-size: 28px;
+  color: #252525;
+  margin: 0 0 8px;
+}
+
+.admin-orders-header p {
+  color: #777;
+  margin: 0;
+}
+
+.admin-orders-header a {
+  background: #333;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.admin-orders-header a:hover {
+  background: #555;
+}
+
+/* Summary Cards */
+.order-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.order-summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #333;
+}
+
+.order-summary-card h3 {
+  color: #777;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.order-summary-card h2 {
+  color: #252525;
+  font-size: 26px;
+  margin: 0;
+}
+
+/* Orders List */
+.orders-list > h2 {
+  font-size: 22px;
+  color: #252525;
+  margin-bottom: 20px;
+}
+
+/* Individual Order Card */
+.order-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Order Header */
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-card-header h3 {
+  font-size: 17px;
+  color: #333;
+  margin: 0 0 5px;
+}
+
+.order-card-header p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Customer Information */
+.order-customer-info {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-customer-info h3,
+.order-products h3 {
+  font-size: 17px;
+  color: #333;
+  margin: 0 0 15px;
+}
+
+.order-customer-info p {
+  color: #666;
+  font-size: 14px;
+  margin: 9px 0;
+  line-height: 1.5;
+}
+
+.order-customer-info strong {
+  color: #333;
+}
+
+/* Ordered Products */
+.order-products {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 0;
+  color: #666;
+  font-size: 14px;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.order-product-item:last-child {
+  border-bottom: none;
+}
+
+/* Order Total */
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.order-card-footer strong {
+  font-size: 16px;
+  color: #333;
+}
+
+.order-card-footer h2 {
+  font-size: 23px;
+  color: #333;
+  margin: 0;
+}
+
+/* Empty Orders */
+.orders-list > p {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-orders-page {
+    padding: 20px 15px;
+  }
+
+  .admin-orders-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-product-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .order-card-footer {
+    align-items: flex-start;
+    gap: 10px;
+    flex-direction: column;
+  }
+}
+.order-status-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.order-status-control label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+.order-status-control select {
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.order-status-control select:focus {
+  border-color: #333;
+}
+
+@media (max-width: 768px) {
+  .order-status-control {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 15px;
+  }
+}

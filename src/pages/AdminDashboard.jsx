@@ -2,10 +2,12 @@
 import "./AdminDashboard.css";
 import { useContext } from "react";
 import { ProductContext } from "../context/ProductContext";
+import { OrderContext } from "../context/OrderContext";
 import { useNavigate } from "react-router-dom";
 
 function AdminDashboard() {
   const { products } = useContext(ProductContext);
+  const { orders } = useContext(OrderContext);
   const navigate = useNavigate();
 
 const handleLogout = () => {
@@ -49,12 +51,12 @@ const handleLogout = () => {
 
           <div className="admin-card">
             <h3>Total Products</h3>
-            <h2>0</h2>
+            <h2>{products.length}</h2>
           </div>
 
           <div className="admin-card">
             <h3>Total Orders</h3>
-            <h2>0</h2>
+             <h2>{orders.length}</h2>
           </div>
 
           <div className="admin-card">
