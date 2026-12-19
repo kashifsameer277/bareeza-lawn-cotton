@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { FaShoppingBag, FaUser } from "react-icons/fa";
 import { CartContext } from "../context/CartContext";
+import bareezaLogo from "../assets/bareeza-logo.png";
 import "./Navbar.css";
 
 function Navbar() {
@@ -21,9 +22,12 @@ function Navbar() {
 
       <nav className="navbar">
         <Link to="/" className="brand">
-          BAREEZA
-          <span>LAWN & COTTON</span>
-        </Link>
+  <img
+    src={bareezaLogo}
+    alt="Bareeza Lawn & Cotton by AKS Collection"
+    className="brand-logo"
+  />
+</Link>
 
         <div className="nav-links">
           <Link to="/">Home</Link>
