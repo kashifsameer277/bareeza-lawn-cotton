@@ -1,13 +1,17 @@
 
 import { useState, useContext } from "react";
+import { useLocation } from "react-router-dom";
 import { ProductContext } from "../context/ProductContext";
 import "./Shop.css";
 import ProductCard from "../components/ProductCard";
 
 function Shop() {
   const { products } = useContext(ProductContext);
-  const [selectedCategory, setSelectedCategory] =
-    useState("All Products");
+  const location = useLocation();
+
+  const [selectedCategory, setSelectedCategory] = useState(
+    location.state?.selectedCategory || "All Products"
+  );
 
   const categories = [
     "All Products",

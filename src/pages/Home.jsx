@@ -1,5 +1,6 @@
 
 import ProductCard from "../components/ProductCard";
+import { Link } from "react-router-dom";
 import "./Home.css";
 import CategorySection from "../components/CategorySection";
 
@@ -53,9 +54,9 @@ function Home() {
             premium lawn and cotton suits.
           </p>
 
-          <button className="shop-button">
-            EXPLORE COLLECTION
-          </button>
+          <Link to="/shop" className="shop-button">
+  EXPLORE COLLECTION
+</Link>
         </div>
 
       </section>

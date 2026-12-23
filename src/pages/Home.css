@@ -46,6 +46,8 @@ center/cover no-repeat;
   cursor: pointer;
   letter-spacing: 1px;
   transition: 0.3s;
+  display: inline-block;
+text-decoration: none;
 }
 
 .shop-button:hover {
